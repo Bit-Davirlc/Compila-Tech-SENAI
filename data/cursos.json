@@ -1527,5 +1527,19 @@
     "modalidade": "A Distância",
     "link": "https://www.sp.senai.br/curso/por-dentro-dos-agentes-de-inteligencia-artificial/113347",
     "destaque": false
+  },
+  {
+    "id": 102705,
+    "nome": "Microsoft Office Word",
+    "areas": [
+      "Programação",
+      "IA"
+    ],
+    "descricao": "O curso de Aperfeiçoamento Profissional de Microsoft Office Word tem por objetivo o desenvolvimento de competências necessárias para utilizar os recursos do Microsoft Word Office, bem como preparar o profissional para obter as certificações MO-100 (Microsoft Word Office).",
+    "cargaHoraria": "20 horas",
+    "status": "Disponível",
+    "modalidade": "Presencial",
+    "link": "https://www.sp.senai.br/curso/microsoft-office-word/102705",
+    "destaque": false
   }
 ]
