@@ -1541,5 +1541,20 @@
     "modalidade": "Presencial",
     "link": "https://www.sp.senai.br/curso/microsoft-office-word/102705",
     "destaque": false
+  },
+  {
+    "id": 110984,
+    "nome": "CyBR - PRINCÍPIOS DE CIBERSEGURANÇA",
+    "areas": [
+      "Segurança",
+      "Dados",
+      "IA"
+    ],
+    "descricao": "O curso de Aperfeiçoamento Profissional CyBR - Princípios de Cibersegurança tem por objetivo desenvolver competências relacionadas aos conceitos, riscos, boas práticas e ferramentas fundamentais da cibersegurança, visando proteger informações e dispositivos, prevenindo ataques e fortalecendo hábitos seguros no uso da tecnologia.",
+    "cargaHoraria": "8 horas",
+    "status": "Disponível",
+    "modalidade": "A Distância",
+    "link": "https://www.sp.senai.br/curso/cybr-principios-de-ciberseguranca/110984",
+    "destaque": true
   }
 ]
